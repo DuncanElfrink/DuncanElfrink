@@ -26,7 +26,7 @@ $duncan = [
     'locatie'   => 'Tiel, Nederland 🇳🇱',
     'werk'      => 'Assistent Shop Manager @ Odido',
     'bedrijf'   => 'Oprichter van Websjef — websites op maat',
-    'ook'       => 'Mede-eigenaar van Reversed.GG (hosting)',
+    'ook'       => 'Head of Sales and Support van Reversed.GG (hosting)',
     'focus'     => ['webdevelopment', 'SaaS-platformen', 'automatisering'],
     'motto'     => 'Niet lullen maar bouwen.',
 ];
