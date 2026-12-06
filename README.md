@@ -35,7 +35,7 @@ $duncan = [
 - 🌐 Met **[Websjef](https://websjef.nl)** bouw ik websites, webshops en beheerpanelen voor ondernemers door heel Nederland
 - 🧰 Daarnaast werk ik aan eigen **SaaS-platformen** onder de *Sjef*-familie
 - ⚡ Ik hou van strak, snel en zonder onnodige frameworks — gewoon PHP & MySQL die doen wat ze moeten doen
-- 🌙 Dark mode > light mode. Altijd.
+- 🌙 Light mode > Dark mode. Altijd.
 
 ---
 
