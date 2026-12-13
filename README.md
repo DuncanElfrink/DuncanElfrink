@@ -57,7 +57,7 @@ $duncan = [
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,mysql,laravel,js,html,css,tailwind,nodejs&theme=dark" alt="Languages & frameworks" /><br/>
-  <img src="[https://skillicons.dev/icons?i=linux,nginx,apache,cloudflare,git,github,vscode,raspberrypi&theme=dark](https://skillicons.dev/icons?i=linux,nginx,cloudflare,git,github,vscode,raspberrypi&theme=dark)" alt="Tools" /><br/>
+  <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,git,github,vscode,raspberrypi&theme=dark" alt="Tools" /><br/>
   <img src="https://skillicons.dev/icons?i=discord,lua,java&theme=dark" alt="Hobby" />
 </p>
 
